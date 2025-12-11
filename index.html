@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+  <link rel="stylesheet" href="styles/buttons.css">
+</head>
+<body>
+  <a>
+    <button id="Blue" class="btn-primary">Click Me!</button>
+  </a>
+  <a style="margin-left:10px;">
+    <button id="Gray" class="btn-secondary">Secondary</button>
+  </a>
+  <div style="margin-top:12px;">
+    <a>
+      <button id="Outline" class="btn-outline">Outline</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="Small" class="btn-primary btn-sm">Small</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="Large" class="btn-primary btn-lg">Large</button>
+    </a>
+  </div>
+  <div style="margin-top:12px;">
+    <a>
+      <button id="OutlineSecondary" class="btn-outline btn-outline-secondary">Outline Secondary</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="OutlineSecondarySm" class="btn-outline btn-outline-secondary btn-outline-sm">Outline Secondary Sm</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="OutlineSecondaryLg" class="btn-outline btn-outline-secondary btn-outline-lg">Outline Secondary Lg</button>
+    </a>
+  </div>
+
+  <div style="margin-top:12px;">
+    <a>
+      <button id="Red" class="btn-red">Red</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="RedSm" class="btn-red btn-red-sm">Red Sm</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="RedLg" class="btn-red btn-red-lg">Red Lg</button>
+    </a>
+  </div>
+
+  <div style="margin-top:12px;">
+    <a>
+      <button id="OutlineRed" class="btn-outline-red btn-outline">Outline Red</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="OutlineRedSm" class="btn-outline-red btn-outline btn-outline-sm">Outline Red Sm</button>
+    </a>
+    <a style="margin-left:10px;">
+      <button id="OutlineRedLg" class="btn-outline-red btn-outline btn-outline-lg">Outline Red Lg</button>
+    </a>
+  </div>
+  <div style="margin-top:12px;">
+    <!-- Download button uses images/Download.png and images/Download Hover.png -->
+    <a>
+      <button id="DownloadBtn" class="btn btn-download" aria-label="Download">
+        <img id="DownloadIcon" src="images/Download.png" alt="Download">
+      </button>
+    </a>
+  </div>
+  <script>
+    document.getElementById('Blue').addEventListener('click', function() {
+      // alert('Button clicked! This is the action.');
+      ;
+    });
+    // Swap download icon on hover/focus using JS so missing images don't leave an empty button
+    (function() {
+      var btn = document.getElementById('DownloadBtn');
+      var img = document.getElementById('DownloadIcon');
+      if (!btn || !img) return;
+      var normal = 'images/Download.png';
+      var hover = 'images/Download Hover.png';
+
+      btn.addEventListener('mouseenter', function() { img.src = hover; });
+      btn.addEventListener('mouseleave', function() { img.src = normal; });
+      btn.addEventListener('focus', function() { img.src = hover; });
+      btn.addEventListener('blur', function() { img.src = normal; });
+    })();
+  </script>
+
+</body>
+</html>

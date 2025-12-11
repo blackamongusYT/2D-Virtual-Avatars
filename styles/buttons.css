@@ -1,0 +1,120 @@
+/* Button variables */
+:root {
+  --btn-primary: #007bff;
+  --btn-primary-hover: #0056b3;
+  --btn-secondary: #6c757d;
+  --btn-secondary-hover: #5a6268;
+  --btn-red: #dc3545;
+  --btn-red-hover: #b02a37;
+  --btn-white: #ffffff;
+}
+
+/* Ensure pointer cursor for all button elements and button classes */
+button { cursor: pointer; }
+
+/* Download button (image swap on hover) */
+.btn-download {
+  width: 100px;
+  height: 100px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-download img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+
+
+/* Base button - shared by all variants */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-family: inherit;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  color: var(--btn-white);
+  background: transparent;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, transform 80ms ease, box-shadow 120ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+/* Solid variants */
+.btn-primary {
+  background-color: var(--btn-primary);
+  color: var(--btn-white);
+}
+.btn-primary:hover { background-color: var(--btn-primary-hover); }
+
+.btn-secondary {
+  background-color: var(--btn-secondary);
+  color: var(--btn-white);
+}
+.btn-secondary:hover { background-color: var(--btn-secondary-hover); }
+
+.btn-red {
+  background-color: var(--btn-red);
+  color: var(--btn-white);
+}
+.btn-red:hover { background-color: var(--btn-red-hover); }
+
+/* Outline variants (color-specific) */
+.btn-outline {
+  background-color: transparent;
+  color: var(--btn-primary);
+  border: 1px solid var(--btn-primary);
+}
+.btn-outline:hover {
+  background-color: var(--btn-primary);
+  color: var(--btn-white);
+}
+
+.btn-outline-primary { color: var(--btn-primary); border-color: var(--btn-primary); }
+.btn-outline-primary:hover { background-color: var(--btn-primary); color: var(--btn-white); }
+
+.btn-outline-secondary { color: var(--btn-secondary); border-color: var(--btn-secondary); }
+.btn-outline-secondary:hover { background-color: var(--btn-secondary); color: var(--btn-white); }
+
+.btn-outline-red { color: var(--btn-red); border-color: var(--btn-red); }
+.btn-outline-red:hover { background-color: var(--btn-red); color: var(--btn-white); }
+
+/* Size modifiers (solid and outline use same class names) */
+.btn-sm { padding: 6px 12px; font-size: 0.875rem; border-radius: 4px; }
+.btn-lg { padding: 12px 28px; font-size: 1.125rem; border-radius: 6px; }
+
+.btn-outline-sm { padding: 6px 12px; font-size: 0.875rem; border-radius: 4px; }
+.btn-outline-lg { padding: 12px 28px; font-size: 1.125rem; border-radius: 6px; }
+
+/* Red size helpers (optional convenience classes) */
+.btn-red-sm { padding: 6px 12px; font-size: 0.875rem; border-radius: 4px; }
+.btn-red-lg { padding: 12px 28px; font-size: 1.125rem; border-radius: 6px; }
+
+/* Focus-visible accessibility styles */
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.18); }
+.btn-primary:focus-visible { box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); }
+.btn-secondary:focus-visible { box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.25); }
+.btn-red:focus-visible { box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.25); }
+.btn-outline:focus-visible { box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.12); }
+.btn-outline-secondary:focus-visible { box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.12); }
+.btn-outline-red:focus-visible { box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.12); }
+
